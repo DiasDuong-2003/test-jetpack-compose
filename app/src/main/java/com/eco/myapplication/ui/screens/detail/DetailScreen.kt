@@ -110,6 +110,7 @@ fun DetailScreen(onNavigateBack: () -> Unit, modifier: Modifier = Modifier) {
                 modifier = Modifier.padding(top = 16.dp)
             ) {
                 Text(text = "👈 Quay lại màn trước")
+
             }
         }
     }
